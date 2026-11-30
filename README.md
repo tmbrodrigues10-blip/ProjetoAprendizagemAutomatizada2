@@ -1,0 +1,1 @@
+# ProjetoAprendizagemAutomatizada2
