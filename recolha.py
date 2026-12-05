@@ -1,11 +1,5 @@
-"""Recolha de acórdãos da DGSI e extração dos factos provados e da pena.
+"""Recolha de acórdãos da DGSI e extração dos factos provados e da pena"""
 
-Uso (Colab):
-  !pip install requests beautifulsoup4 pandas
-  !python recolha.py "URL_DA_LISTA_OU_PESQUISA" --max 500
-Correr uma vez por cada Relação. O URL é copiado da barra do browser.
-As páginas ficam em cache (pasta html/), por isso pode ser interrompido e retomado.
-"""
 import argparse, hashlib, re, time
 from itertools import zip_longest
 from pathlib import Path
